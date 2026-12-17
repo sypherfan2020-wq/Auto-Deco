@@ -1,0 +1,14 @@
+{
+  "geode": "v5.0.0",
+  "gd": "2.2074",
+  "id": "gdkd.autodecorator",
+  "name": "AutoDecorator",
+  "version": "v1.0.0",
+  "developer": "gd kD",
+  "description": "Generate decorative object patterns in the Geometry Dash level editor.",
+  "tags": [
+    "editor",
+    "utility",
+    "enhancement"
+  ]
+}
